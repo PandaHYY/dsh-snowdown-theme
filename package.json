@@ -1,0 +1,51 @@
+{
+  "name": "dsh-snowdown-theme",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Winter and Christmas theme for DeepSeek Harness: aurora background, falling snow, snow-topped inputs and bubbles, and Christmas decorations.",
+  "license": "MIT",
+  "author": "PandaHYY",
+  "homepage": "https://github.com/PandaHYY/dsh-snowdown-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PandaHYY/dsh-snowdown-theme.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "snow",
+    "christmas"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "icon-180.png"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

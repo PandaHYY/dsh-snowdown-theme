@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF5FF"/>
+      <stop offset="0.5" stop-color="#D5EAFF"/>
+      <stop offset="1" stop-color="#BFDCF7"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E2F1FF"/>
+      <stop offset="1" stop-color="#B7D5F2"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#AFD5F3"/>
+    </linearGradient>
+    <linearGradient id="bub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6F3FF"/>
+      <stop offset="1" stop-color="#CBE6FF"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <rect width="190" height="360" fill="url(#side)"/>
+  <path d="M0 22 Q 48 46 96 30 Q 144 46 190 22" fill="none" stroke="#2F8A5C" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#FFE7A8">
+    <circle cx="24" cy="31" r="3"/><circle cx="60" cy="38" r="3"/><circle cx="100" cy="37" r="3"/><circle cx="140" cy="38" r="3"/><circle cx="170" cy="29" r="3"/>
+  </g>
+  <g fill="#E2B04A"><path d="M92 46l4-9 4 9-4 2z"/><path d="M88 52h16l-4 8h-8z"/></g>
+  <g fill="#D64550"><circle cx="42" cy="52" r="5"/><circle cx="130" cy="52" r="5"/></g>
+  <text x="30" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#10283F">Snowdown</text>
+  <rect x="150" y="76" width="56" height="18" rx="9" fill="#C9454F"/>
+  <text x="178" y="89" font-family="sans-serif" font-size="10" fill="#FFF7E3" text-anchor="middle">圣诞限定</text>
+  <rect x="18" y="112" width="154" height="38" rx="10" fill="url(#btn)" stroke="#4C9BD6"/>
+  <path d="M18 120C24 118 30 113 40 113C50 113 54 121 64 121C74 121 78 114 90 114C104 114 108 122 120 122C130 122 134 116 146 116C156 116 160 120 172 119L172 128H18Z" fill="url(#cap)"/>
+  <text x="95" y="137" font-family="sans-serif" font-size="13" fill="#12395C" text-anchor="middle">新会话</text>
+  <g fill="#FFFFFF" opacity=".9">
+    <circle cx="30" cy="46" r="3"/><circle cx="240" cy="70" r="4"/><circle cx="320" cy="40" r="3"/><circle cx="420" cy="90" r="5"/><circle cx="520" cy="60" r="3"/><circle cx="590" cy="120" r="4"/><circle cx="280" cy="140" r="3"/><circle cx="480" cy="170" r="4"/><circle cx="360" cy="210" r="3"/><circle cx="560" cy="240" r="4"/>
+  </g>
+  <rect x="330" y="88" width="270" height="52" rx="16" fill="url(#bub)" stroke="#93C8F5"/>
+  <path d="M330 80C340 78 352 72 368 72C384 72 390 82 406 82C422 82 430 72 450 72C470 72 478 82 496 82C512 82 522 76 540 76C558 76 566 84 590 84L590 94H330Z" fill="url(#cap)"/>
+  <text x="350" y="120" font-family="sans-serif" font-size="13" fill="#10283F">先给我看看冰雪节风格的界面</text>
+  <g transform="translate(372 240)">
+    <rect width="240" height="72" rx="18" fill="#FFFFFF" stroke="#6FB0E6" stroke-opacity=".5"/>
+    <path d="M4 18C10 15 18 10 30 10C42 10 48 20 60 20C72 20 80 10 96 10C112 10 118 20 132 20C146 20 154 12 170 12C186 12 194 20 208 20C220 20 230 16 236 18L236 26H4Z" fill="url(#cap)"/>
+    <use href="#star" x="40" y="-12" width="18" height="18"/>
+    <text x="20" y="48" font-family="sans-serif" font-size="12" fill="#3D5C7A">给 DeepSeek 发送消息…</text>
+    <circle cx="214" cy="56" r="11" fill="#1D5F9E"/>
+    <path d="M208 56h12M214 50v12" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g id="star" fill="#E2B04A"><path d="M9 0l2.1 5.3 5.7.4-4.4 3.7 1.4 5.5L9 11.9 4.2 14.9l1.4-5.5L1.2 5.7l5.7-.4z"/></g>
+  <g transform="translate(470 150)">
+    <g fill="none" stroke="#E7C98F" stroke-width="2" stroke-linecap="round"><path d="M12 20C11 12 7 8 2 5M12 16C9 11 7 8 4 6M24 20C25 12 29 8 34 5M24 16C27 11 29 8 32 6"/></g>
+    <rect x="4" y="30" width="28" height="18" rx="8" fill="#B9793F"/>
+    <path d="M4 36c-8 0-12-3-14-8" fill="none" stroke="#B9793F" stroke-width="3" stroke-linecap="round"/>
+    <rect x="10" y="22" width="16" height="6" rx="2" fill="#D64550"/>
+    <circle cx="12" cy="36" r="1.6" fill="#2B2B36"/><circle cx="24" cy="36" r="1.6" fill="#2B2B36"/>
+  </g>
+  <g transform="translate(560 210)">
+    <path d="M6 18C7 8 14 3 24 4C29 4 31 8 28 11C25 15 20 16 18 19Z" fill="#D64550"/>
+    <rect x="4" y="18" width="18" height="6" rx="3" fill="#FFFFFF"/>
+    <circle cx="28" cy="10" r="4" fill="#FFFFFF"/>
+  </g>
+  <text x="320" y="346" font-family="Georgia, serif" font-size="13" fill="#3D5C7A" text-anchor="middle">Snowdown · 极光 · 飘雪 · 雪帽 · 驯鹿 · 圣诞老人</text>
+</svg>
