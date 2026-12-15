@@ -14,19 +14,13 @@ A winter and Christmas theme plugin for [DeepSeek Harness](https://deepseek.com)
 
 ## Install
 
-From the DSH plugin market (once listed), or from a terminal:
-
-```sh
-dsh plugin add dsh-snowdown-theme
-```
-
-Install directly from GitHub source:
+From the DSH plugin market (once listed), or directly from GitHub source in a terminal:
 
 ```sh
 dsh plugin add github:PandaHYY/dsh-snowdown-theme
 ```
 
-The plugin declares `dsh.bundle.patch` in `package.json` (`./cordis.patch.yml`), so `dsh plugin add` can install it from npm or from this repository.
+The package is not published to npm yet; installing from GitHub source works without an npm package. The plugin declares `dsh.bundle.patch` in `package.json` (`./cordis.patch.yml`), so `dsh plugin add` can install it from this repository.
 
 ## Compatibility
 
@@ -61,19 +55,13 @@ MIT
 
 ## 安装
 
-在 DSH 插件市场搜索 Snowdown Theme（收录后），或在终端执行：
-
-```sh
-dsh plugin add dsh-snowdown-theme
-```
-
-也可以直接从 GitHub 源码安装：
+在 DSH 插件市场搜索 Snowdown Theme（收录后），或直接从 GitHub 源码安装：
 
 ```sh
 dsh plugin add github:PandaHYY/dsh-snowdown-theme
 ```
 
-插件在 `package.json` 中声明了 `dsh.bundle.patch`（`./cordis.patch.yml`），可以通过 `dsh plugin add` 从 npm 或仓库安装。
+当前尚未发布到 npm；直接从 GitHub 源码安装即可，不需要 npm 包。插件在 `package.json` 中声明了 `dsh.bundle.patch`（`./cordis.patch.yml`），因此 `dsh plugin add` 可以从本仓库安装。
 
 ## 兼容性
 
