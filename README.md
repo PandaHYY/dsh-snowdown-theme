@@ -8,6 +8,8 @@ Real screenshots of the plugin running in DeepSeek Harness:
 
 ![Snowdown Theme in light mode, screenshot of the running plugin](docs/preview-light.png)
 
+![Snowdown Theme on the DSH home screen with the sidebar and composer decorated](docs/preview-home.png)
+
 ## What it does
 
 - Aurora gradient background, drifting snowflakes, and large slow-spinning snowflake decorations.
@@ -54,6 +56,8 @@ MIT
 ![Snowdown Theme 深色主题实际运行截图](docs/preview.png)
 
 ![Snowdown Theme 浅色主题实际运行截图](docs/preview-light.png)
+
+![Snowdown Theme 在 DSH 首页的实际效果：侧边栏与输入框装饰](docs/preview-home.png)
 
 ## 功能
 
