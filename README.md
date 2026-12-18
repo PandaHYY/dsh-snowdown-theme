@@ -2,7 +2,11 @@
 
 A winter and Christmas theme plugin for [DeepSeek Harness](https://deepseek.com) (DSH).
 
-![Snowdown theme preview](docs/preview.png)
+Real screenshots of the plugin running in DeepSeek Harness:
+
+![Snowdown Theme in dark mode, screenshot of the running plugin](docs/preview.png)
+
+![Snowdown Theme in light mode, screenshot of the running plugin](docs/preview-light.png)
 
 ## What it does
 
@@ -14,7 +18,7 @@ A winter and Christmas theme plugin for [DeepSeek Harness](https://deepseek.com)
 
 ## Install
 
-From the DSH plugin market (once listed), or directly from GitHub source in a terminal:
+From the DSH plugin market, or directly from GitHub source in a terminal:
 
 ```sh
 dsh plugin add github:PandaHYY/dsh-snowdown-theme
@@ -45,6 +49,12 @@ MIT
 
 给 DeepSeek Harness 用的冬日圣诞主题插件。
 
+以下是插件在 DeepSeek Harness 中实际运行的截图：
+
+![Snowdown Theme 深色主题实际运行截图](docs/preview.png)
+
+![Snowdown Theme 浅色主题实际运行截图](docs/preview-light.png)
+
 ## 功能
 
 - 极光渐变背景、飘雪，以及缓慢旋转的大雪花装饰。
@@ -55,7 +65,7 @@ MIT
 
 ## 安装
 
-在 DSH 插件市场搜索 Snowdown Theme（收录后），或直接从 GitHub 源码安装：
+在 DSH 插件市场搜索 Snowdown Theme，或直接从 GitHub 源码安装：
 
 ```sh
 dsh plugin add github:PandaHYY/dsh-snowdown-theme
